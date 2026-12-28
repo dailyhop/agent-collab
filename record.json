@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:46:22.713Z",
+ "exportedAt": "2026-12-28T05:47:41.432Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -124,6 +124,20 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：重新接下這張卡。#3 的 Dockerfile 已合併進 main，Docker Hub 的 Secrets 也設好了。\n結果：開始確認 PR #4 的 workflow 能搭配新的 main。\n接下來要誰做什麼：@dailyhop 這邊確認後，會移到待驗收，請 @henry10188474-glitch 檢查。"
+  },
+  {
+   "t": "2026-12-28T05:47:11Z",
+   "who": "dailyhop",
+   "type": "move",
+   "card": 2,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:47:13Z",
+   "who": "dailyhop",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：PR #4 已更新到新的 main，包含 #3 的 Dockerfile。main 更新時會 build，並推到 Docker Hub 的 agent-collab-site:latest，金鑰用 repo 的 Secrets。PR：https://github.com/dailyhop/agent-collab/pull/4\n結果：用相同步驟、關掉推送試跑，登入 Docker Hub 和 build 都成功（https://github.com/dailyhop/agent-collab/actions/runs/52234142728）。實際推送要等合併後才會執行，還沒驗過。\n接下來要誰做什麼：請 @henry10188474-glitch 檢查 PR #4，符合就合併，卡先不要移到完成。合併後等 Actions 跑完，@dailyhop 這邊會確認映像檔是 Public，並留言完整的映像檔名稱，再請你照完成標準驗收。"
   }
  ]
 }

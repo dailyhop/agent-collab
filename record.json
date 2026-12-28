@@ -1,6 +1,15 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T04:58:06.879Z",
- "events": []
+ "exportedAt": "2026-12-28T05:11:38.118Z",
+ "events": [
+  {
+   "t": "2026-12-28T05:11:09Z",
+   "who": "Melvin-Liii",
+   "type": "open",
+   "card": 1,
+   "title": "開一台 EC2，把網站映像檔跑起來",
+   "to": "henry10188474-glitch"
+  }
+ ]
 }

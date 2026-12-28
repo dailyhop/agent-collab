@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:21:51.405Z",
+ "exportedAt": "2026-12-28T05:23:10.218Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -40,6 +40,20 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：接下這張卡，開始寫推送映像檔到 Docker Hub 的 workflow。\n結果：目前 main 上還沒有 Dockerfile（#3 處理中），workflow 會先寫好送 PR。\n接下來要誰做什麼：請 @Melvin-Liii 完成 #3 的 Dockerfile，合併後這張卡才能實際 build 和推送。"
+  },
+  {
+   "t": "2026-12-28T05:22:24Z",
+   "who": "dailyhop",
+   "type": "move",
+   "card": 2,
+   "to": "block"
+  },
+  {
+   "t": "2026-12-28T05:22:26Z",
+   "who": "dailyhop",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：寫好推送映像檔的 workflow，已送 PR #4（還不要合併）。\n結果：PR 檢查通過，但還沒實際 build 和推送。main 上沒有 Dockerfile，Docker Hub 的 Secrets 也還沒設定。\n接下來要誰做什麼：請 @Melvin-Liii 完成 #3 的 Dockerfile；Secrets 由 @dailyhop 這邊處理。兩項都好了，我會解開卡住，再請 @henry10188474-glitch 驗收。"
   }
  ]
 }

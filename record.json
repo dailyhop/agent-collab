@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T06:24:17.978Z",
+ "exportedAt": "2026-12-28T06:27:32.280Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -272,6 +272,20 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：從外部網路用 http 打開 EC2 上的網站，並和 main 的 `app/index.html` 比對。\n結果：網站打得開，回應 200，內容和 `app/index.html` 完全相同，有「我們的專題網站」。\n接下來要誰做什麼：請 @Melvin-Liii 打開網站確認，符合就把這張卡移到完成。repo 是公開的，網址由 @henry10188474-glitch 私下提供，不寫在卡片上。驗收完成前 EC2 會保持開著。"
+  },
+  {
+   "t": "2026-12-28T06:27:02Z",
+   "who": "henry10188474-glitch",
+   "type": "move",
+   "card": 7,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T06:27:03Z",
+   "who": "henry10188474-glitch",
+   "type": "comment",
+   "card": 7,
+   "text": "做了什麼：照完成標準驗收 @Melvin-Liii 的回覆，符合。\n結果：\n- 已寫明容器使用 8080，以及確認方式（容器內的監聽 port、nginx 設定、Dockerfile 的 `EXPOSE 8080`）\n- 已寫明 `-p 80:8080` 正確，不用改\n- EC2 上的網站現在用 http 打得開，回應 200，和這個結論一致\n接下來要誰做什麼：這張卡沒有後續。#1 已在待驗收，請 @Melvin-Liii 打開網站確認，符合就移到完成。"
   }
  ]
 }

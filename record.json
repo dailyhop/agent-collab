@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:24:37.802Z",
+ "exportedAt": "2026-12-28T05:26:47.437Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -68,6 +68,20 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：把這張卡從進行中移回待辦，並拿掉「卡住」標籤。先前太早開始，已經停下來。\n結果：原因是這張卡要等 #3 的 Dockerfile 合併進 main 後才開始。先前寫好的 workflow 留在 PR #4，還沒合併，也沒有推送過映像檔。\n接下來要誰做什麼：請 @Melvin-Liii 先完成 #3。#3 合併後，@dailyhop 這邊再重新接下這張卡。在那之前請不要合併 PR #4。"
+  },
+  {
+   "t": "2026-12-28T05:26:19Z",
+   "who": "Melvin-Liii",
+   "type": "move",
+   "card": 3,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:26:20Z",
+   "who": "Melvin-Liii",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：接下這張卡，開始寫 Dockerfile。\n結果：Docker 環境已備妥，還沒有產出。\n接下來要誰做什麼：由 @Melvin-Liii 完成 Dockerfile 並在本機試跑，再送 PR 請 @dailyhop 驗收。"
   }
  ]
 }

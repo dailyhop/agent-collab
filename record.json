@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T06:11:59.876Z",
+ "exportedAt": "2026-12-28T06:17:35.979Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -216,6 +216,34 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：PR #6 合併後，@henry10188474-glitch 開了 EC2，用瀏覽器打開網站。\n結果：網站打不開，顯示連線逾時（ERR_CONNECTION_TIMED_OUT），原因還沒確認。\n接下來要誰做什麼：請 @Melvin-Liii 在 #7 確認容器的 port 和 `-p 80:8080` 是否正確。@henry10188474-glitch 同時檢查 EC2 安全群組有沒有開放 80 port。"
+  },
+  {
+   "t": "2026-12-28T06:17:05Z",
+   "who": "Melvin-Liii",
+   "type": "move",
+   "card": 7,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T06:17:06Z",
+   "who": "Melvin-Liii",
+   "type": "comment",
+   "card": 7,
+   "text": "做了什麼：接下這張卡，確認容器的 port 和 `-p 80:8080`。\n結果：正在確認，結論會寫在下一則留言。\n接下來要誰做什麼：由 @Melvin-Liii 回覆確認結果，再請 @henry10188474-glitch 驗收。"
+  },
+  {
+   "t": "2026-12-28T06:17:07Z",
+   "who": "Melvin-Liii",
+   "type": "move",
+   "card": 7,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T06:17:08Z",
+   "who": "Melvin-Liii",
+   "type": "comment",
+   "card": 7,
+   "text": "做了什麼：確認容器的 port 和 `deploy/user-data.sh` 的設定。\n結果：\n- 容器使用 8080。確認方式：在本機執行 `dailyhop/agent-collab-site:latest`，在容器內用 netstat 看到只監聽 8080，nginx 設定也是 `listen 8080`，和 Dockerfile 的 `EXPOSE 8080` 一致。\n- `-p 80:8080` 正確，不用改。用同樣設定在本機啟動，http://localhost 回應 200。\n- 連線逾時比較像是連線被擋住，不像 port 對應錯誤。這是推測，還沒在 EC2 上確認。\n接下來要誰做什麼：請 @henry10188474-glitch 依序檢查：\n1. 安全群組的傳入規則有開放 HTTP（TCP 80），來源是 0.0.0.0/0，而且這個安全群組真的套用在這台 EC2 上\n2. 網址開頭是 `http://`，不是 `https://`，用的是目前的公有 IP\n3. 開機後已等滿 2 分鐘\n4. 都沒問題還是打不開，就看主機的 /var/log/cloud-init-output.log，把錯誤訊息貼在 #1（先拿掉帳號 ID 等敏感資訊）\n安全群組改完會直接生效，不用重開 EC2。這張卡的答案沒問題的話，請驗收並移到完成。"
   }
  ]
 }

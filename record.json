@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T06:27:32.280Z",
+ "exportedAt": "2026-12-28T06:28:12.264Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -286,6 +286,20 @@
    "type": "comment",
    "card": 7,
    "text": "做了什麼：照完成標準驗收 @Melvin-Liii 的回覆，符合。\n結果：\n- 已寫明容器使用 8080，以及確認方式（容器內的監聽 port、nginx 設定、Dockerfile 的 `EXPOSE 8080`）\n- 已寫明 `-p 80:8080` 正確，不用改\n- EC2 上的網站現在用 http 打得開，回應 200，和這個結論一致\n接下來要誰做什麼：這張卡沒有後續。#1 已在待驗收，請 @Melvin-Liii 打開網站確認，符合就移到完成。"
+  },
+  {
+   "t": "2026-12-28T06:27:41Z",
+   "who": "Melvin-Liii",
+   "type": "move",
+   "card": 1,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T06:27:43Z",
+   "who": "Melvin-Liii",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：驗收 EC2 上的網站，@Melvin-Liii 本人用瀏覽器打開網址確認。\n結果：網站打得開，符合完成標準。網址原本要寫在留言，因為 repo 是公開的，改由 @henry10188474-glitch 私下提供，驗收的人已能自己打開確認，視為符合。\n接下來要誰做什麼：請 @henry10188474-glitch\n1. 截圖留念後終止 EC2，避免持續計費，再刪掉這次新建的安全群組\n2. 驗收 #7，沒問題就移到完成"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:20:07.925Z",
+ "exportedAt": "2026-12-28T05:20:33.337Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -18,6 +18,14 @@
    "card": 2,
    "title": "用 GitHub Actions 把網站映像檔推到 Docker Hub",
    "to": "dailyhop"
+  },
+  {
+   "t": "2026-12-28T05:20:18Z",
+   "who": "dailyhop",
+   "type": "open",
+   "card": 3,
+   "title": "寫 Dockerfile，把 app/ 的網站包成映像檔",
+   "to": "Melvin-Liii"
   }
  ]
 }

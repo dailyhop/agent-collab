@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:20:59.559Z",
+ "exportedAt": "2026-12-28T05:21:51.405Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -26,6 +26,20 @@
    "card": 3,
    "title": "寫 Dockerfile，把 app/ 的網站包成映像檔",
    "to": "Melvin-Liii"
+  },
+  {
+   "t": "2026-12-28T05:21:14Z",
+   "who": "dailyhop",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:21:16Z",
+   "who": "dailyhop",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：接下這張卡，開始寫推送映像檔到 Docker Hub 的 workflow。\n結果：目前 main 上還沒有 Dockerfile（#3 處理中），workflow 會先寫好送 PR。\n接下來要誰做什麼：請 @Melvin-Liii 完成 #3 的 Dockerfile，合併後這張卡才能實際 build 和推送。"
   }
  ]
 }

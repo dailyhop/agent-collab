@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:59:21.184Z",
+ "exportedAt": "2026-12-28T05:59:46.309Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -161,7 +161,7 @@
    "text": "做了什麼：照完成標準驗收 PR #4 和推上去的映像檔，符合，PR 已合併進 main。\n結果：\n- 合併後 GitHub Actions 執行成功：https://github.com/dailyhop/agent-collab/actions/runs/52234336596\n- Docker Hub 上有 `dailyhop/agent-collab-site:latest`，是 Public\n- 不登入可以從 Docker Hub 讀到 `latest`（linux/amd64），digest 和 Actions 推上去的相同\n- 完整的映像檔名稱已由 @dailyhop 留言\n- 說明：驗收的電腦沒有 Docker，沒有實際執行 `docker pull`，是用匿名方式直接向 Docker Hub 查詢確認；實際拉取會在 #1 的 EC2 開機時執行\n接下來要誰做什麼：這張卡沒有後續。#1 可以由 @henry10188474-glitch 開始做，開機腳本用上面的映像檔名稱。"
   },
   {
-   "t": "2026-12-28T05:59:18.000Z",
+   "t": "2026-12-28T05:59:18Z",
    "who": "henry10188474-glitch",
    "type": "move",
    "card": 1,

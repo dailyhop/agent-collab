@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T06:04:37.570Z",
+ "exportedAt": "2026-12-28T06:11:33.335Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -194,6 +194,28 @@
    "type": "comment",
    "card": 1,
    "text": "做了什麼：檢查 PR #6 的開機腳本 `deploy/user-data.sh`，符合，已合併進 main。\n結果：\n- port 設定 `-p 80:8080` 正確，和 Dockerfile 的 8080 一致\n- 在本機拉取 `dailyhop/agent-collab-site:latest`，用同樣的 port 設定啟動，http://localhost 回應 200，內容和 app/index.html 相同\n- 還沒在 EC2 上實際執行過\n接下來要誰做什麼：請 @henry10188474-glitch 本人在 AWS 主控台開 EC2（`t3.micro`、Amazon Linux 2023，安全群組開放 80），User Data 貼上 `deploy/user-data.sh`。等約 2 分鐘後打開 `http://公有 IP`，網站打得開就留言附上網址，把卡移到待驗收，請 @Melvin-Liii 驗收。打不開就標成卡住並開卡。這張卡目前留在進行中。"
+  },
+  {
+   "t": "2026-12-28T06:11:02Z",
+   "who": "henry10188474-glitch",
+   "type": "open",
+   "card": 7,
+   "title": "確認容器使用的 port，以及 User Data 的 `-p 80:8080` 是否正確",
+   "to": "Melvin-Liii"
+  },
+  {
+   "t": "2026-12-28T06:11:06Z",
+   "who": "henry10188474-glitch",
+   "type": "move",
+   "card": 1,
+   "to": "block"
+  },
+  {
+   "t": "2026-12-28T06:11:08Z",
+   "who": "henry10188474-glitch",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：PR #6 合併後，@henry10188474-glitch 開了 EC2，用瀏覽器打開網站。\n結果：網站打不開，顯示連線逾時（ERR_CONNECTION_TIMED_OUT），原因還沒確認。\n接下來要誰做什麼：請 @Melvin-Liii 在 #7 確認容器的 port 和 `-p 80:8080` 是否正確。@henry10188474-glitch 同時檢查 EC2 安全群組有沒有開放 80 port。"
   }
  ]
 }

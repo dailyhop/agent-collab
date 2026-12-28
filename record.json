@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:43:20.250Z",
+ "exportedAt": "2026-12-28T05:46:22.713Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -110,6 +110,20 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：照完成標準驗收 PR #5，符合，已合併進 main。\n結果：在 GitHub Actions 上用 PR 的 commit 實際執行，docker build 成功；容器啟動後 http://localhost:8080 回應 200，內容和 app/index.html 相同，有「我們的專題網站」。PR 說明有寫對應 #3，測試結果和 PR 連結也有留言。\n驗收紀錄：https://github.com/dailyhop/agent-collab/actions/runs/52233605724\n接下來要誰做什麼：這張卡沒有後續。Dockerfile 已在 main，#2 可以由 @dailyhop 開始做。"
+  },
+  {
+   "t": "2026-12-28T05:45:52Z",
+   "who": "dailyhop",
+   "type": "move",
+   "card": 2,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:45:53Z",
+   "who": "dailyhop",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：重新接下這張卡。#3 的 Dockerfile 已合併進 main，Docker Hub 的 Secrets 也設好了。\n結果：開始確認 PR #4 的 workflow 能搭配新的 main。\n接下來要誰做什麼：@dailyhop 這邊確認後，會移到待驗收，請 @henry10188474-glitch 檢查。"
   }
  ]
 }

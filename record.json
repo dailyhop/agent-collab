@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:42:56.864Z",
+ "exportedAt": "2026-12-28T05:43:20.250Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -98,7 +98,7 @@
    "text": "做了什麼：新增 Dockerfile，把 app/ 的網站包成映像檔，容器使用 8080 port。PR：https://github.com/dailyhop/agent-collab/pull/5\n結果：docker build 成功，在本機啟動容器後，瀏覽器打開 http://localhost:8080 看得到「我們的專題網站」。\n接下來要誰做什麼：請 @dailyhop 照完成標準驗收，符合就合併 PR，並把這張卡移到完成。"
   },
   {
-   "t": "2026-12-28T05:42:41.000Z",
+   "t": "2026-12-28T05:42:40Z",
    "who": "dailyhop",
    "type": "move",
    "card": 3,

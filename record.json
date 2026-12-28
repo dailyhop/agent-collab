@@ -1,7 +1,7 @@
 {
  "group": "agent-collab",
  "repo": "https://github.com/dailyhop/agent-collab",
- "exportedAt": "2026-12-28T05:48:14.578Z",
+ "exportedAt": "2026-12-28T05:59:21.184Z",
  "events": [
   {
    "t": "2026-12-28T05:11:09Z",
@@ -138,6 +138,41 @@
    "type": "comment",
    "card": 2,
    "text": "做了什麼：PR #4 已更新到新的 main，包含 #3 的 Dockerfile。main 更新時會 build，並推到 Docker Hub 的 agent-collab-site:latest，金鑰用 repo 的 Secrets。PR：https://github.com/dailyhop/agent-collab/pull/4\n結果：用相同步驟、關掉推送試跑，登入 Docker Hub 和 build 都成功（https://github.com/dailyhop/agent-collab/actions/runs/52234142728）。實際推送要等合併後才會執行，還沒驗過。\n接下來要誰做什麼：請 @henry10188474-glitch 檢查 PR #4，符合就合併，卡先不要移到完成。合併後等 Actions 跑完，@dailyhop 這邊會確認映像檔是 Public，並留言完整的映像檔名稱，再請你照完成標準驗收。"
+  },
+  {
+   "t": "2026-12-28T05:55:09Z",
+   "who": "dailyhop",
+   "type": "comment",
+   "card": 2,
+   "text": "完整的映像檔名稱：`dailyhop/agent-collab-site:latest`\n\n做了什麼：PR #4 合併後，確認映像檔已推上 Docker Hub，並測試不登入能不能拉到。\n結果：\n- GitHub Actions 執行成功：https://github.com/dailyhop/agent-collab/actions/runs/52234336596\n- @dailyhop 已在 Docker Hub 確認是 Public\n- 不登入可以取得 `latest`（linux/amd64），每一層都下載完成、雜湊相符，裡面有「我們的專題網站」。測試的電腦沒有 Docker，所以是直接向 Docker Hub 下載，沒有執行 `docker pull` 指令本身。\n\n接下來要誰做什麼：請 @henry10188474-glitch 照完成標準驗收，執行 `docker pull dailyhop/agent-collab-site:latest` 確認，符合就把這張卡移到完成。#1 的開機腳本可以填上面的名稱，容器用 8080 port，主機 80 對容器 8080。"
+  },
+  {
+   "t": "2026-12-28T05:58:37Z",
+   "who": "henry10188474-glitch",
+   "type": "move",
+   "card": 2,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:58:38Z",
+   "who": "henry10188474-glitch",
+   "type": "comment",
+   "card": 2,
+   "text": "做了什麼：照完成標準驗收 PR #4 和推上去的映像檔，符合，PR 已合併進 main。\n結果：\n- 合併後 GitHub Actions 執行成功：https://github.com/dailyhop/agent-collab/actions/runs/52234336596\n- Docker Hub 上有 `dailyhop/agent-collab-site:latest`，是 Public\n- 不登入可以從 Docker Hub 讀到 `latest`（linux/amd64），digest 和 Actions 推上去的相同\n- 完整的映像檔名稱已由 @dailyhop 留言\n- 說明：驗收的電腦沒有 Docker，沒有實際執行 `docker pull`，是用匿名方式直接向 Docker Hub 查詢確認；實際拉取會在 #1 的 EC2 開機時執行\n接下來要誰做什麼：這張卡沒有後續。#1 可以由 @henry10188474-glitch 開始做，開機腳本用上面的映像檔名稱。"
+  },
+  {
+   "t": "2026-12-28T05:59:18.000Z",
+   "who": "henry10188474-glitch",
+   "type": "move",
+   "card": 1,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:59:19Z",
+   "who": "henry10188474-glitch",
+   "type": "comment",
+   "card": 1,
+   "text": "做了什麼：接下這張卡，開始寫 EC2 的 User Data 腳本。\n結果：需要的映像檔 `dailyhop/agent-collab-site:latest` 已在 Docker Hub（#2 已完成），腳本還沒有產出。\n接下來要誰做什麼：由 @henry10188474-glitch 寫好腳本，送 PR 請 @Melvin-Liii 檢查。"
   }
  ]
 }
